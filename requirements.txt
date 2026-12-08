@@ -7,4 +7,4 @@ catboost
 xgboost
 dill
 flask
-#-e .
+streamlit==1.40.1
